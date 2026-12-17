@@ -1,31 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>O teu acesso · Biblioteca Visual de Pele</title>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>O teu acesso · Biblioteca Visual de Pele</title>
 <style>
-  html, body { margin:0; background:#FBF9FF; color:#1C2340; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  .wrap { max-width:560px; margin:0 auto; padding:64px 20px; text-align:center; }
-  .badge { display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; background:#F3EFFD; color:#5133BF; padding:6px 12px; border-radius:99px; font-weight:700; }
-  h1 { font-size:28px; line-height:1.2; margin:18px 0 10px; color:#14215C; }
-  p { font-size:17px; line-height:1.55; color:#5B6280; }
-  .card { background:#fff; border:1px solid #E6DEFA; border-radius:16px; padding:24px 20px; margin-top:28px; }
-  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:#1F9D63; margin-right:8px; animation:p 1.6s infinite; }
-  @keyframes p { 50% { opacity:.3; } }
-  @media (prefers-reduced-motion: reduce) { .dot { animation:none; } }
-</style>
-</head>
-<body>
-  <div class="wrap">
-    <span class="badge">Compra confirmada</span>
-    <h1>Biblioteca Visual de Pele · 200 Guias Visuais + 7 Bónus Grátis</h1>
-    <p>Obrigada! Estamos a acabar de preparar o teu material. Esta mesma página vai ser atualizada com todos os teus ficheiros.</p>
-    <div class="card">
-      <p><span class="dot"></span><strong>Guarda este link</strong></p>
-      <p>É o teu acesso para sempre. Volta a entrar dentro de algumas horas e vais encontrar o produto principal e todos os bónus.</p>
-    </div>
-  </div>
-</body>
-</html>
+:root{--navy:#14215c;--vio:#6b46d6;--vio2:#5133bf;--gold:#f2b53a;--paper:#fbf9ff;--paper2:#f3effd;--ink:#1c2340;--soft:#5b6280;--line:#e6defa;--green:#1f9d63}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:40px 18px 64px}
+.top{text-align:center;margin-bottom:28px}.badge{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--paper2);color:var(--vio2);padding:6px 12px;border-radius:99px;font-weight:700}
+h1{font-size:30px;line-height:1.15;margin:16px 0 10px;color:var(--navy)}p.lead{font-size:17px;line-height:1.55;color:var(--soft);max-width:640px;margin:0 auto}
+h2{font-size:22px;color:var(--navy);margin:38px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink);min-height:128px}
+.card b{font-size:16px;color:var(--navy);line-height:1.25}.card small{color:var(--soft);font-size:13px;line-height:1.4}
+.num{font-size:12px;font-weight:800;color:var(--vio2);letter-spacing:.06em}.go{margin-top:auto;font-weight:700;color:var(--green);font-size:14px}
+a.card:hover{border-color:var(--vio);box-shadow:0 4px 14px rgba(107,70,214,.14)}.card.soon{background:var(--paper2);opacity:.85}.card.soon .go{color:var(--soft)}
+.steps{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:22px}.steps ol{margin:8px 0 0 18px;padding:0;line-height:1.65;color:var(--ink)}
+.foot{margin-top:40px;text-align:center;color:var(--soft);font-size:13px}
+</style></head><body><div class="wrap">
+<div class="top"><span class="badge">Compra confirmada</span>
+<h1>Biblioteca Visual de Pele · 200 Guias Visuais + 7 Bónus Grátis</h1>
+<p class="lead">Guarda esta página: é o teu acesso para sempre. Abre cada coleção em PDF no telemóvel, no tablet ou no computador, ou imprime em A4 as páginas que mais usas.</p></div>
+<div class="steps"><b>Por onde começar</b><ol>
+<li>Abre a Coleção 01 e vê uma guia: cada página tem a ilustração, as secções numeradas e a caixa <i>Fazer · Evitar · Encaminhar</i>.</li>
+<li>Escolhe a coleção do tema que precisas (acne, pigmentação, peelings, ativos…) e consulta a guia certa em segundos.</li>
+<li>Imprime os quadros de parede (Bónus 7) e a ficha de avaliação (Bónus 1) para a tua cabine.</li></ol></div>
+<h2>As 20 coleções (G001–G200)</h2><div class="grid">
+<a class="card" href="colecoes/colecao-01.pdf"><span class="num">01</span><b>Fundamentos da Pele</b><small>G001 – G010 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-02.pdf"><span class="num">02</span><b>Fisiologia da Pele</b><small>G011 – G020 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-03.pdf"><span class="num">03</span><b>Tipos e Condições da Pele</b><small>G021 – G030 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-04.pdf"><span class="num">04</span><b>Análise da Pele</b><small>G031 – G040 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-05.pdf"><span class="num">05</span><b>Fototipos e Pigmentação</b><small>G041 – G050 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-06.pdf"><span class="num">06</span><b>Acne e Pele Oleosa</b><small>G051 – G060 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-07.pdf"><span class="num">07</span><b>Envelhecimento da Pele</b><small>G061 – G070 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-08.pdf"><span class="num">08</span><b>Condições Cutâneas Comuns</b><small>G071 – G080 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-09.pdf"><span class="num">09</span><b>Ativos Cosméticos</b><small>G081 – G090 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-10.pdf"><span class="num">10</span><b>Peelings e Cabine</b><small>G091 – G100 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-11.pdf"><span class="num">11</span><b>Rotinas e Cuidados em Casa</b><small>G101 – G110 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-12.pdf"><span class="num">12</span><b>Segurança e Contraindicações</b><small>G111 – G120 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-13.pdf"><span class="num">13</span><b>Mais Condições Cutâneas</b><small>G121 – G130 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-14.pdf"><span class="num">14</span><b>Tratar Peles Escuras</b><small>G131 – G140 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<a class="card" href="colecoes/colecao-15.pdf"><span class="num">15</span><b>Mais Ativos Cosméticos</b><small>G141 – G150 · 10 guias · PDF</small><span class="go">Abrir →</span></a>
+<div class="card soon"><span class="num">16</span><b>Técnicas de Cabine</b><small>G151 – G160 · 10 guias</small><span class="go">Em preparação</span></div>
+<div class="card soon"><span class="num">17</span><b>A Pele ao Longo da Vida</b><small>G161 – G170 · 10 guias</small><span class="go">Em preparação</span></div>
+<div class="card soon"><span class="num">18</span><b>Pele do Corpo</b><small>G171 – G180 · 10 guias</small><span class="go">Em preparação</span></div>
+<div class="card soon"><span class="num">19</span><b>Ciência dos Produtos: Noções Básicas</b><small>G181 – G190 · 10 guias</small><span class="go">Em preparação</span></div>
+<div class="card soon"><span class="num">20</span><b>Depilação, Sobrancelhas e Pestanas</b><small>G191 – G200 · 10 guias</small><span class="go">Em preparação</span></div>
+</div>
+<h2>Os 7 bónus</h2><div class="grid">
+<a class="card bon" href="bonus/bonus-1-ficha-profissional-de-avaliacao-da-pele.pdf"><span class="num">Bónus 1</span><b>Ficha Profissional de Avaliação da Pele</b><small>Fichas prontas a imprimir para preencher com cada cliente.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-2-semaforo-dos-ingredientes-ativos.pdf"><span class="num">Bónus 2</span><b>Semáforo dos Ingredientes Ativos</b><small>O que combinar, o que alternar e o que nunca misturar.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-3-30-protocolos-de-tratamento-passo-a-passo.pdf"><span class="num">Bónus 3</span><b>30 Protocolos de Tratamento Passo a Passo</b><small>Prontos a usar por tipo de pele e objetivo.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-4-guia-visual-de-peelings-quimicos.pdf"><span class="num">Bónus 4</span><b>Guia Visual de Peelings Químicos</b><small>Concentrações, tempos, sinais e cuidados posteriores para a cabine.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-5-como-ler-os-rotulos-dos-ingredientes.pdf"><span class="num">Bónus 5</span><b>Como Ler os Rótulos dos Ingredientes</b><small>Aprende a ler a lista INCI e a escolher produtos com critério.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-6-os-quadros-de-casos-parecidos.pdf"><span class="num">Bónus 6</span><b>Os Quadros de Casos Parecidos</b><small>Quadros comparativos para distinguir o que se parece.</small><span class="go">Abrir →</span></a>
+<a class="card bon" href="bonus/bonus-7-quadros-de-parede-para-a-cabine.pdf"><span class="num">Bónus 7</span><b>Quadros de Parede para a Cabine</b><small>Pósteres A4 para imprimir e afixar na cabine.</small><span class="go">Abrir →</span></a>
+</div>
+<p class="foot">Material educativo. Não substitui a formação profissional nem a indicação médica.</p>
+</div></body></html>
